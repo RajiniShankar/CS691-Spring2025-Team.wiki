@@ -9,9 +9,8 @@ Team email: [epateam2025@gmail.com](epateam2025@gmail.com)
 In the era of online education, remote learning has become increasingly prevalent, bringing both opportunities and challenges. While online assessments have become standard practice, ensuring academic integrity remains a significant challenge. Current online proctoring solutions are either cost-prohibitive for many institutions or lack comprehensive examination guidelines and security measures.
 
 # Project Description
-<div style="text-align: justify;">
+
 Real-Time Facial Recognition in Exam Proctoring Applications addresses the critical challenge of maintaining academic integrity in online education environments. This project aims to develop an affordable, accessible proctoring system that uses facial recognition technology to authenticate student identity at exam start, continuously monitor presence during assessments, detect suspicious behaviors like unusual gaze patterns, and identify unauthorized individuals in the testing environment. The solution balances effective monitoring with important considerations for privacy, data security, and algorithmic fairness, making reliable proctoring technology accessible to educational institutions regardless of budget constraints. By focusing on both integrity and accessibility, this project helps democratize quality remote assessment tools in an increasingly digital educational landscape.
-</div>
 
 # Team Members
 
@@ -23,8 +22,38 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | [Praharshareddy59@gmail.com](Praharshareddy59@gmail.com) | [Siddharthn2792@gmail.com](Siddharthn2792@gmail.com) | [Suchithreddyus@gmail.com](Suchithreddyus@gmail.com) | [rajinishankar18@hotmail.com](rajinishankar18@hotmail.com) |
 | Developer/Backend Tester| Team Leader/Developer | Scrum Master/Tester | Developer/Project Manager|
 
-## Project Design
-# Brainstorming Design
+# Project Design
+## Brainstorming Design
+## Final Design
 
 
+# Technologies Used
 
+### Web Application Technologies
+| | | |
+|:---:|:---:|:---:|
+| ![Backend](https://flask.palletsprojects.com/en/2.0.x/_static/flask-icon.png) | ![WebSockets](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/WebSockets_Logo.svg/1200px-WebSockets_Logo.svg.png) | ![Frontend](https://miro.medium.com/max/792/1*lJ32Bl-lHWmNMUSiSq17gQ.png) |
+| **Backend Framework** | **Real-Time Communication** | **Frontend Technologies** |
+| Flask or FastAPI: Lightweight Python web frameworks | WebSockets: Enables real-time, two-way communication | HTML/CSS/JavaScript: Standard web technologies |
+| Suitable for serving ML models and handling HTTP requests | Essential for live video streaming and interaction | WebRTC: Enables real-time communication of video data |
+
+### AI/Computer Vision Tools
+
+| | | |
+|:---:|:---:|:---:|
+| ![OpenSeeface](https://github.com/emilianavt/OpenSeeFace/raw/master/images/demo.png) | ![Dlib](http://dlib.net/dlib-logo.png) | ![OpenCV](https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_black-2.png) |
+| **OpenSeeFace** | **Dlib** | **OpenCV** |
+| Tracks eyes, head position, and gaze movement | A modern C++ toolkit for face detection and landmark estimation | Open-source computer vision and machine learning library |
+| Can detect if someone turns away or looks at another screen | Used for head pose estimation in real-time applications | Used for image processing tasks like reading video frames |
+| Uses Dlib + OpenCV and runs efficiently on CPU | | |
+
+### Deployment Tools
+
+| | |
+|:---:|:---:|
+| ![Docker](https://www.docker.com/sites/default/files/d8/2019-07/vertical-logo-monochromatic.png) | ![NGINX](https://nginx.org/nginx.png) |
+| **Docker** | **NGINX** |
+| Containerization platform for packaging the application | Web server used as a reverse proxy and load balancer |
+| Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
+
+  
