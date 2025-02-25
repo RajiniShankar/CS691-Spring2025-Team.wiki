@@ -29,6 +29,33 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 # Technologies Used
 
+### Web Application Technologies
+| | | |
+|:---:|:---:|:---:|
+| ![Backend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/flask-icon.png) | ![WebSockets](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/WebSockets_Logo.svg) | ![Frontend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/frontend-tech.png) |
+| **Backend Framework** | **Real-Time Communication** | **Frontend Technologies** |
+| Flask or FastAPI: Lightweight Python web frameworks | WebSockets: Enables real-time, two-way communication | HTML/CSS/JavaScript: Standard web technologies |
+| Suitable for serving ML models and handling HTTP requests | Essential for live video streaming and interaction | WebRTC: Enables real-time communication of video data |
+
+### AI/Computer Vision Tools
+
+| | | |
+|:---:|:---:|:---:|
+| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenSeeFace.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/dlib-logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenCV_logo.png) |
+| **OpenSeeFace** | **Dlib** | **OpenCV** |
+| Tracks eyes, head position, and gaze movement | A modern C++ toolkit for face detection and landmark estimation | Open-source computer vision and machine learning library |
+| Can detect if someone turns away or looks at another screen | Used for head pose estimation in real-time applications | Used for image processing tasks like reading video frames |
+| Uses Dlib + OpenCV and runs efficiently on CPU | | |
+
+### Deployment Tools
+
+| | |
+|:---:|:---:|
+| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/docker-logo.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
+| **Docker** | **NGINX** |
+| Containerization platform for packaging the application | Web server used as a reverse proxy and load balancer |
+| Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
+
 
 
   
