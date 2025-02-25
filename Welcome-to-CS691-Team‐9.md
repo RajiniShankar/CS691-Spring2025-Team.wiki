@@ -4,10 +4,16 @@
 A real-time facial recognition system designed for online exam proctoring.
 
 Team email: [epateam2025@gmail.com](epateam2025@gmail.com)
-## Problem Statement
+
+# Problem Statement
 In the era of online education, remote learning has become increasingly prevalent, bringing both opportunities and challenges. While online assessments have become standard practice, ensuring academic integrity remains a significant challenge. Current online proctoring solutions are either cost-prohibitive for many institutions or lack comprehensive examination guidelines and security measures.
 
-## Team Members
+# Project Description
+<div style="text-align: justify;">
+Real-Time Facial Recognition in Exam Proctoring Applications addresses the critical challenge of maintaining academic integrity in online education environments. This project aims to develop an affordable, accessible proctoring system that uses facial recognition technology to authenticate student identity at exam start, continuously monitor presence during assessments, detect suspicious behaviors like unusual gaze patterns, and identify unauthorized individuals in the testing environment. The solution balances effective monitoring with important considerations for privacy, data security, and algorithmic fairness, making reliable proctoring technology accessible to educational institutions regardless of budget constraints. By focusing on both integrity and accessibility, this project helps democratize quality remote assessment tools in an increasingly digital educational landscape.
+</div>
+
+# Team Members
 
 | | | | |
 |:---:|:---:|:---:|:---:|
@@ -15,11 +21,10 @@ In the era of online education, remote learning has become increasingly prevalen
 | **Praharsha Reddy beemidi** | **Sai Siddharth Narkatpalli** | **Suchith Reddy** | **Rajini Shankar Ramachandran** |
 | [Pb65165n@pace.edu](Pb65165n@pace.edu) | [Sn70770p@pace.edu](Sn70770p@pace.edu) | [Sj31721n@pace.edu](Sj31721n@pace.edu) | [rr97759n@pace.edu](rr97759n@pace.edu) |
 | [Praharshareddy59@gmail.com](Praharshareddy59@gmail.com) | [Siddharthn2792@gmail.com](Siddharthn2792@gmail.com) | [Suchithreddyus@gmail.com](Suchithreddyus@gmail.com) | [rajinishankar18@hotmail.com](rajinishankar18@hotmail.com) |
-| Role/Position | Team Leader/Developer | Scrum Master/Tester | Developer/Project Manager|
+| Developer/Backend Tester| Team Leader/Developer | Scrum Master/Tester | Developer/Project Manager|
 
-## Project Documentation
+## Project Design
+# Brainstorming Design
 
- 1. Sai Sidharth Narkatpally
- 2. Rajini Shankar Ramachandran
- 3. Suchith Reddy
- 4. Praharsha Reddy beemidi
+
+
