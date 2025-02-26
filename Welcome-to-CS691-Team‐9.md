@@ -72,6 +72,11 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | [Problem Statement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Problem%20Statement.docx) | Overview of the problem our project addresses |
 | [Team Members and Roles](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Team%20Members%20and%20Roles.docx) | Team composition and responsibilities |
 | [Technology Used](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Technology%20used.docx) | Technical stack and tools 
+### Sprint 1 MVP
+**MVPs**
+- Team Details/ Roles Assigning
+- Project Problem Statement Discussion
+- Brainstorming Ideas.
 
 ### Sprint 2
 
@@ -79,6 +84,13 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 |----------|-------------|
 | [Project Implementation](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%202%20Implementation.docx) | Project implementation details |
 | [Kanban Board](https://github.com/users/RajiniShankar/projects/2)  | Team Planning |
+
+### Sprint 2 MVP
+**MVPs**
+- Collecting Information about the problem Statement
+- Developing the webpage as planned [Project File](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Project/exam-proctoring)
+- Assigning tasks for the next sprint [Kanban Board](https://github.com/users/RajiniShankar/projects/2/views/1)
+- Developing Wiki-page
 
 ## Team Working Agreement
 
