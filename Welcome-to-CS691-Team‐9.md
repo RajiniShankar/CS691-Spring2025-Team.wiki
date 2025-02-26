@@ -88,12 +88,14 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 |----------|-------------|
 | [Project Implementation](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%202%20Implementation.docx) | Project implementation details |
 | [Kanban Board](https://github.com/users/RajiniShankar/projects/2)  | Team Planning |
+| [Lierature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey)  | Individual Literature Survey |
 
 ### Sprint 2 MVP
 **MVPs**
 - Collecting Information about the problem Statement
 - Developing the webpage as planned [Project File](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Project/exam-proctoring)
 - Assigning tasks for the next sprint [Kanban Board](https://github.com/users/RajiniShankar/projects/2/views/1)
+- Referring to IEEE papers and finding out the drawbacks as in Literature Survey Format [Lierature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey) 
 - Developing Wiki-page
 
 
