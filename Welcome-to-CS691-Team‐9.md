@@ -54,7 +54,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | | |
 |:---:|:---:|
-| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Docker.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
+| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/docker.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
 | **Docker** | **NGINX** |
 | Containerization platform for packaging the application | Web server used as a reverse proxy and load balancer |
 | Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
