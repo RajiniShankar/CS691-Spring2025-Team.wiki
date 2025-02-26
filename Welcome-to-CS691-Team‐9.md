@@ -23,14 +23,8 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | [Praharshareddy59@gmail.com](Praharshareddy59@gmail.com) | [Siddharthn2792@gmail.com](Siddharthn2792@gmail.com) | [Suchithreddyus@gmail.com](Suchithreddyus@gmail.com) | [rajinishankar18@hotmail.com](rajinishankar18@hotmail.com) |
 | Developer/Backend Tester| Team Leader/Developer | Scrum Master/Tester | Developer/Project Manager|
 
-# Project Design
-## Brainstorming Design
-## Final Design
-
 
 # Technologies Used
-
-
 
 ### Web Application Technologies
 
@@ -63,6 +57,16 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 # CS691 - Spring 2024 Deliverables
 
+# Project Design
+| |
+|:---:|
+## Brainstorming Design
+| |
+|:---:|
+## Final Design
+| |
+|:---:|
+
 ## Sprint
 
 ### Sprint 1
@@ -91,6 +95,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 - Developing the webpage as planned [Project File](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Project/exam-proctoring)
 - Assigning tasks for the next sprint [Kanban Board](https://github.com/users/RajiniShankar/projects/2/views/1)
 - Developing Wiki-page
+
 
 ## Team Working Agreement
 
