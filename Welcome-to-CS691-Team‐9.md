@@ -63,7 +63,6 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 # CS691 - Spring 2024 Deliverables
 
 ## Sprint 1
-## Project Documentation
 
 | Document | Description |
 |:---------|:------------|
@@ -71,4 +70,35 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | [Team Members and Roles](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Team%20Members%20and%20Roles.docx) | Team composition and responsibilities |
 | [Technology Used](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Technology%20used.docx) | Technical stack and tools 
 
+## Sprint 2
+| Document | Description |
+|:---------|:------------|
+
+
+## Team Working Agreement
+
+
+| Document | Description |
+|:---------|:------------|
+| [Team Agreement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | Our comprehensive team agreement outlining our collaborative approach |
+
+### Agreement Highlights:
+
+**Team Structure**
+- Roles and responsibilities
+- Leadership and coordination
+
+**Communication**
+- Primary and backup communication channels
+- Response time expectations
+- Meeting protocols
+
+**Workflow**
+- Task assignment process
+- Version control practices
+- Quality assurance procedures
+
+**Conflict Resolution**
+- Steps for addressing disagreements
+- Escalation path when needed
   
