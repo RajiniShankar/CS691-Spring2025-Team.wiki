@@ -1,1 +1,104 @@
+# Real-Time Facial Recognition in Exam Proctoring Applications
 
+## Project Overview
+A real-time facial recognition system designed for online exam proctoring.
+
+Team email: [epateam2025@gmail.com](epateam2025@gmail.com)
+
+# Problem Statement
+In the era of online education, remote learning has become increasingly prevalent, bringing both opportunities and challenges. While online assessments have become standard practice, ensuring academic integrity remains a significant challenge. Current online proctoring solutions are either cost-prohibitive for many institutions or lack comprehensive examination guidelines and security measures.
+
+# Project Description
+
+Real-Time Facial Recognition in Exam Proctoring Applications addresses the critical challenge of maintaining academic integrity in online education environments. This project aims to develop an affordable, accessible proctoring system that uses facial recognition technology to authenticate student identity at exam start, continuously monitor presence during assessments, detect suspicious behaviors like unusual gaze patterns, and identify unauthorized individuals in the testing environment. The solution balances effective monitoring with important considerations for privacy, data security, and algorithmic fairness, making reliable proctoring technology accessible to educational institutions regardless of budget constraints. By focusing on both integrity and accessibility, this project helps democratize quality remote assessment tools in an increasingly digital educational landscape.
+
+# Team Members
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![Praharsha Reddy beemidi](https://github.com/user-attachments/assets/f8510efb-4c4a-4eac-87ed-97a92d278290) | ![Sai Siddharth Narkatpalli](https://github.com/user-attachments/assets/4c262e65-f6c4-40f5-b337-f481ae948a7e) | ![Suchith Reddy](https://github.com/user-attachments/assets/a9966705-6aa6-4a5d-a541-b701a565f93e) | ![Rajini Shankar Ramachandran](https://github.com/user-attachments/assets/ad96c0fd-7f1e-479c-9a31-95e49deef51f) |
+| **Praharsha Reddy beemidi** | **Sai Siddharth Narkatpalli** | **Suchith Reddy** | **Rajini Shankar Ramachandran** |
+| [Pb65165n@pace.edu](Pb65165n@pace.edu) | [Sn70770p@pace.edu](Sn70770p@pace.edu) | [Sj31721n@pace.edu](Sj31721n@pace.edu) | [rr97759n@pace.edu](rr97759n@pace.edu) |
+| [Praharshareddy59@gmail.com](Praharshareddy59@gmail.com) | [Siddharthn2792@gmail.com](Siddharthn2792@gmail.com) | [Suchithreddyus@gmail.com](Suchithreddyus@gmail.com) | [rajinishankar18@hotmail.com](rajinishankar18@hotmail.com) |
+| Developer/Backend Tester| Team Leader/Developer | Scrum Master/Tester | Developer/Project Manager|
+
+# Project Design
+## Brainstorming Design
+## Final Design
+
+
+# Technologies Used
+
+
+
+### Web Application Technologies
+
+| | | |
+|:---:|:---:|:---:|
+| ![Backend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/flask-icon.png) | ![WebSockets](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/WebSockets_Logo.png) | ![Frontend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/html5-logo.png) |
+| **Backend Framework** | **Real-Time Communication** | **Frontend Technologies** |
+| Flask or FastAPI: Lightweight Python web frameworks | WebSockets: Enables real-time, two-way communication | HTML/CSS/JavaScript: Standard web technologies |
+| Suitable for serving ML models and handling HTTP requests | Essential for live video streaming and interaction | WebRTC: Enables real-time communication of video data |
+
+### AI/Computer Vision Tools
+
+| | | |
+|:---:|:---:|:---:|
+| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenSeeFace-logo.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/dlib-logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenCV-logo.png) |
+| **OpenSeeFace** | **Dlib** | **OpenCV** |
+| Tracks eyes, head position, and gaze movement | A modern C++ toolkit for face detection and landmark estimation | Open-source computer vision and machine learning library |
+| Can detect if someone turns away or looks at another screen | Used for head pose estimation in real-time applications | Used for image processing tasks like reading video frames |
+| Uses Dlib + OpenCV and runs efficiently on CPU | | |
+
+### Deployment Tools
+
+| | |
+|:---:|:---:|
+| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/docker-logo.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
+| **Docker** | **NGINX** |
+| Containerization platform for packaging the application | Web server used as a reverse proxy and load balancer |
+| Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
+
+
+# CS691 - Spring 2024 Deliverables
+
+## Sprint 1
+
+| Document | Description |
+|:---------|:------------|
+| [Problem Statement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Problem%20Statement.docx) | Overview of the problem our project addresses |
+| [Team Members and Roles](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Team%20Members%20and%20Roles.docx) | Team composition and responsibilities |
+| [Technology Used](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Technology%20used.docx) | Technical stack and tools 
+
+## Sprint 2
+| Document | Description |
+|:---------|:------------|
+
+
+## Team Working Agreement
+
+
+| Document | Description |
+|:---------|:------------|
+| [Team Agreement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | Our comprehensive team agreement outlining our collaborative approach |
+
+### Agreement Highlights:
+
+**Team Structure**
+- Roles and responsibilities
+- Leadership and coordination
+
+**Communication**
+- Primary and backup communication channels
+- Response time expectations
+- Meeting protocols
+
+**Workflow**
+- Task assignment process
+- Version control practices
+- Quality assurance procedures
+
+**Conflict Resolution**
+- Steps for addressing disagreements
+- Escalation path when needed
+  
