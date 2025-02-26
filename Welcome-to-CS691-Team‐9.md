@@ -4,7 +4,7 @@
 A real-time facial recognition system designed for online exam proctoring.
 
 Team email: [epateam2025@gmail.com](epateam2025@gmail.com)
-Team Planning: [Kanban Board](https://github.com/users/RajiniShankar/projects/2)
+
 
 # Problem Statement
 In the era of online education, remote learning has become increasingly prevalent, bringing both opportunities and challenges. While online assessments have become standard practice, ensuring academic integrity remains a significant challenge. Current online proctoring solutions are either cost-prohibitive for many institutions or lack comprehensive examination guidelines and security measures.
@@ -63,7 +63,9 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 # CS691 - Spring 2024 Deliverables
 
-## Sprint 1
+## Sprint
+
+### Sprint 1
 
 | Document | Description |
 |:---------|:------------|
@@ -71,10 +73,12 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | [Team Members and Roles](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Team%20Members%20and%20Roles.docx) | Team composition and responsibilities |
 | [Technology Used](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Technology%20used.docx) | Technical stack and tools 
 
-## Sprint 2
-| Document | Description |
-|:---------|:------------|
+### Sprint 2
 
+| Document | Description |
+|----------|-------------|
+| [Project Implementation](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%202%20Implementation.docx) | Project implementation details |
+| [Kanban Board](https://github.com/users/RajiniShankar/projects/2)  | Team Planning |
 
 ## Team Working Agreement
 
