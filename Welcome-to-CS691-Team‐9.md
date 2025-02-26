@@ -60,9 +60,15 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
 
 
+# CS691 - Spring 2024 Deliverables
 
+## Sprint 1
+## Project Documentation
 
-
-
+| Document | Description |
+|:---------|:------------|
+| [Problem Statement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Problem%20Statement.docx) | Overview of the problem our project addresses |
+| [Team Members and Roles](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Team%20Members%20and%20Roles.docx) | Team composition and responsibilities |
+| [Technology Used](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Project%20Descriptions/Technology%20used.docx) | Technical stack and tools 
 
   
