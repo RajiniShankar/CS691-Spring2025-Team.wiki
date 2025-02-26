@@ -35,7 +35,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | | | |
 |:---:|:---:|:---:|
-| ![Backend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/flask-icon.png) | ![WebSockets](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/WebSockets_Logo.png) | ![Frontend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/html5-logo.png) |
+| ![Backend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Flask.png) | ![WebSockets](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Websocket.png) | ![Frontend](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Htmlcssjs.png) |
 | **Backend Framework** | **Real-Time Communication** | **Frontend Technologies** |
 | Flask or FastAPI: Lightweight Python web frameworks | WebSockets: Enables real-time, two-way communication | HTML/CSS/JavaScript: Standard web technologies |
 | Suitable for serving ML models and handling HTTP requests | Essential for live video streaming and interaction | WebRTC: Enables real-time communication of video data |
@@ -44,7 +44,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | | | |
 |:---:|:---:|:---:|
-| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenSeeFace-logo.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/dlib-logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/OpenCV-logo.png) |
+| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/download.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Dlib_c++_library_logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/openCV.png) |
 | **OpenSeeFace** | **Dlib** | **OpenCV** |
 | Tracks eyes, head position, and gaze movement | A modern C++ toolkit for face detection and landmark estimation | Open-source computer vision and machine learning library |
 | Can detect if someone turns away or looks at another screen | Used for head pose estimation in real-time applications | Used for image processing tasks like reading video frames |
@@ -54,7 +54,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | | |
 |:---:|:---:|
-| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/docker-logo.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
+| ![Docker](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Docker.png) | ![NGINX](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/nginx-logo.png) |
 | **Docker** | **NGINX** |
 | Containerization platform for packaging the application | Web server used as a reverse proxy and load balancer |
 | Ensures consistent environment across development and production | Handles multiple connections and distributes traffic |
