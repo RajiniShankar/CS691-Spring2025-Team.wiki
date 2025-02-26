@@ -80,7 +80,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | Document | Description |
 |:---------|:------------|
-| [Team Agreement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Team%20Agreement/Team%20Agreement.pdf) | Our comprehensive team agreement outlining our collaborative approach |
+| [Team Agreement](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Team%20Agreement/Team%20Agreement%20-%20CS%20691.pdf) | Our comprehensive team agreement outlining our collaborative approach |
 
 ### Agreement Highlights:
 
