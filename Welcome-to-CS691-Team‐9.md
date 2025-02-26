@@ -44,7 +44,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 | | | |
 |:---:|:---:|:---:|
-| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/download.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Dlib_c++_library_logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/openCV.png) |
+| ![OpenSeeface](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/download.png) | ![Dlib](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/Dlib_c++_library_logo.png) | ![OpenCV](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/LOGO/opencv.png) |
 | **OpenSeeFace** | **Dlib** | **OpenCV** |
 | Tracks eyes, head position, and gaze movement | A modern C++ toolkit for face detection and landmark estimation | Open-source computer vision and machine learning library |
 | Can detect if someone turns away or looks at another screen | Used for head pose estimation in real-time applications | Used for image processing tasks like reading video frames |
