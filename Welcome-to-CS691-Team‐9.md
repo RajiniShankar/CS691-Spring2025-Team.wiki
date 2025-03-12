@@ -98,6 +98,21 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 - Referring to IEEE papers and finding out the drawbacks as in Literature Survey Format [Lierature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey) 
 - Developing Wiki-page
 
+### Sprint 3
+
+| Document | Description |
+|----------|-------------|
+| [Sprint Planning](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%203%20Planning.docx) | Sprint 3 planning details |
+| [Kanban Board](https://github.com/users/RajiniShankar/projects/3)  | Task management and tracking |
+| [Literature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literature%20Survey)  | Research and analysis |
+
+### Sprint 3 MVP
+**MVPs**
+- Implement Django authentication with lecturer/student role differentiation.
+- Develop backend logic for dashboards and exam access.
+- Integrate email notifications for exam start alerts.
+
+
 
 ## Team Working Agreement
 
