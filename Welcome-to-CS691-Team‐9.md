@@ -104,7 +104,7 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 |----------|-------------|
 | [Sprint Planning](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%203%20Planning.docx) | Sprint 3 planning details |
 | [Kanban Board](https://github.com/users/RajiniShankar/projects/3)  | Task management and tracking |
-| [Literature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literature%20Survey)  | Research and analysis |
+| [Literature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey)  | Research and analysis |
 
 ### Sprint 3 MVP
 **MVPs**
