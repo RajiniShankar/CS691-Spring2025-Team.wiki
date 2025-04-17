@@ -64,8 +64,8 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 | |
 |:---:|
 ## Final Design
-| |
-|:---:|
+![Home Page](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/Project_Images/Home_Page.png)
+
 
 ## Sprint
 
