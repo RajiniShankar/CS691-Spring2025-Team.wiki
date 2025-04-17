@@ -57,13 +57,8 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 
 # CS691 - Spring 2024 Deliverables
 
-# Project Design
-| |
-|:---:|
-## Brainstorming Design
-| |
-|:---:|
-## Final Design
+
+## Project Design
 ![Home Page](https://github.com/RajiniShankar/CS691-Spring2025-Team/raw/main/Images/Project_Images/Home_Page.png)
 
 
@@ -112,6 +107,34 @@ Real-Time Facial Recognition in Exam Proctoring Applications addresses the criti
 - Develop backend logic for dashboards and exam access.
 - Integrate email notifications for exam start alerts.
 
+### Sprint 4
+
+| Document | Description |
+|----------|-------------|
+| [Sprint Planning](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%204%20Planning.docx) | Sprint 4 planning details |
+| [Kanban Board](https://github.com/users/RajiniShankar/projects/2) | Task management and tracking |
+| [Literature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey) | Research and analysis |
+
+### Sprint 4 MVP
+**MVPs**
+- Implement bulk user upload functionality for admins via CSV.
+- Develop exam result analytics dashboard for teachers with insights (e.g., pass/fail, trends).
+- Conduct performance testing to ensure stability with 500 concurrent users.
+
+### Sprint 5
+
+| Document | Description |
+|----------|-------------|
+| [Sprint Planning](https://github.com/RajiniShankar/CS691-Spring2025-Team/blob/main/Documents/Sprint%20Planning/Sprint%205%20Planning.docx) | Sprint 5 planning details |
+| [Kanban Board](https://github.com/users/RajiniShankar/projects/2) | Task management and tracking |
+| [Literature Survey](https://github.com/RajiniShankar/CS691-Spring2025-Team/tree/main/Documents/Literacture%20Survey) | Research and analysis |
+
+### Sprint 5 MVP
+**MVPs**
+- Implement AI-based cheating detection to flag suspicious behavior (e.g., tab switching, multiple faces).
+- Enhance accessibility by adding screen reader support (ARIA labels in exam UI).
+- Develop UI to display a timeline of proctoring events.
+- Write unit tests to ensure 80% code coverage for the proctoring module.
 
 
 ## Team Working Agreement
